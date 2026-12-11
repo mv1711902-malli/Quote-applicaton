@@ -1,0 +1,250 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f6ff;
+    color: #202044;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+    color: #25245c;
+}
+
+.logo span {
+    color: #7055e8;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #343454;
+    font-weight: 500;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.tagline {
+    color: #7055e8;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+h1 span {
+    color: #7055e8;
+}
+
+.description {
+    color: #77778e;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Quote Card */
+
+.quote-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 45px 35px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 12px 40px rgba(60, 45, 120, 0.10);
+}
+
+.quote-icon {
+    font-size: 70px;
+    color: #7055e8;
+    line-height: 1;
+}
+
+#quoteText {
+    font-size: 22px;
+    line-height: 1.8;
+    color: #343454;
+    margin: 20px 0;
+}
+
+#quoteAuthor {
+    color: #7055e8;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#generateBtn {
+    background: #7055e8;
+    color: white;
+}
+
+#generateBtn:hover {
+    background: #5037c4;
+    transform: translateY(-2px);
+}
+
+.copy-btn {
+    background: #eeeaff;
+    color: #7055e8;
+}
+
+.copy-btn:hover {
+    background: #ddd5ff;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* History */
+
+.history-section {
+    padding: 50px 9%;
+    background: white;
+}
+
+.history-section h2 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.history-description {
+    text-align: center;
+    color: #888;
+    margin: 10px 0 35px;
+}
+
+.history-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.history-item {
+    background: #f7f5ff;
+    border-left: 5px solid #7055e8;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+.history-item p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.history-item h4 {
+    color: #7055e8;
+    margin-top: 12px;
+}
+
+.history-item small {
+    display: block;
+    margin-top: 8px;
+    color: #888;
+}
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 30px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    background: #f5f6ff;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        padding: 55px 15px;
+    }
+
+    .quote-card {
+        padding: 30px 20px;
+    }
+
+    #quoteText {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .history-section {
+        padding: 40px 5%;
+    }
+}
